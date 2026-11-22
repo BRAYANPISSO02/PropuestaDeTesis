@@ -1,0 +1,9 @@
+{"id": "1d7d0684ad7b70a2", "ts": "2026-11-19T22:06:32.788Z", "role": "user", "text": "Hi"}
+{"id": "2bb0f7fe32ee5af3", "ts": "2026-11-19T22:07:22.941Z", "role": "user", "text": "Hola necesito saber si está funcinando"}
+{"id": "17de416a94c48d93", "ts": "2026-11-19T22:19:56.552Z", "role": "user", "text": "/"}
+{"id": "2bd1dc74af2ba251", "ts": "2026-11-19T22:19:58.327Z", "role": "assistant", "text": "Claude Opus 4.6 is no longer available. Please switch to Claude Opus 5.5.", "model": "claude-opus-4-6", "provider": "antigravity", "effort": "high"}
+{"id": "44a73f24664db580", "ts": "2026-11-19T22:20:02.095Z", "role": "assistant", "text": "Claude Opus 4.6 is no longer available. Please switch to Claude Opus 5.5.", "model": "claude-opus-4-6", "provider": "antigravity", "effort": "high"}
+{"id": "b73b877a5e44a30f", "ts": "2026-11-19T22:20:07.425Z", "role": "assistant", "text": "Claude Opus 4.6 is no longer available. Please switch to Claude Opus 5.5.", "model": "claude-opus-4-6", "provider": "antigravity", "effort": "high"}
+{"id": "2ddf6a7b128fd761", "ts": "2026-11-19T22:20:16.438Z", "role": "assistant", "text": "Claude Opus 4.6 is no longer available. Please switch to Claude Opus 5.5.", "model": "claude-opus-4-6", "provider": "antigravity", "effort": "high"}
+{"id": "321638e933a2e543", "ts": "2026-11-19T22:20:36.961Z", "role": "user", "text": "/"}
+{"id": "85f08d59c8b2a5a7", "ts": "2026-11-19T22:23:25.942Z", "role": "user", "text": "Hi"}
