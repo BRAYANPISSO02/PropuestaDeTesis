@@ -1,0 +1,2 @@
+{"id": "8a7ef4525dd4220a", "ts": "2026-11-24T19:35:45.856Z", "role": "user", "text": "Hola, necesito saber cómo estamos de utilización de opencode y big pickle si puedo interactuar con usted y qué tanto "}
+{"id": "0e9bf4e8b8eca663", "ts": "2026-11-24T19:36:02.020Z", "role": "assistant", "text": "Voy a verificarlo antes de responder: reviso la configuración de opencode, el modelo configurado y si hay algún dato de uso o cuota disponible en este entorno.", "model": "big-pickle", "provider": "opencode"}
