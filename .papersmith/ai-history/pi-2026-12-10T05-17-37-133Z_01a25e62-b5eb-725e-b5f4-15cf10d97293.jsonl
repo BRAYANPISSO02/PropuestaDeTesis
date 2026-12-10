@@ -1,0 +1,2 @@
+{"id": "2c2b9620ecaa2658", "ts": "2026-12-10T05:17:40.969Z", "role": "user", "text": "Reply with exactly: OK"}
+{"id": "4c1f7d3f178072ee", "ts": "2026-12-10T05:17:44.535Z", "role": "assistant", "text": "OK", "model": "gemini-4-neon", "provider": "antigravity", "effort": "medium"}
