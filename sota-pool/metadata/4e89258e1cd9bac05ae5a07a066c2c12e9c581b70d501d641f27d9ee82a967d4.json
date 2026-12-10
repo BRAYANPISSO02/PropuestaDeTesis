@@ -1,0 +1,16 @@
+{
+  "identifier": "10.1016/j.epsr.2024.110665",
+  "resolver": "openalex",
+  "metadata_digest": "4e89258e1cd9bac05ae5a07a066c2c12e9c581b70d501d641f27d9ee82a967d4",
+  "title": "Decision-focused learning under decision dependent uncertainty for power systems with price-responsive demand",
+  "doi": "https://doi.org/10.1016/j.epsr.2024.110665",
+  "year": 2024,
+  "full_text_url": "https://doi.org/10.1016/j.epsr.2024.110665",
+  "authors": [
+    "Petros Ellinas",
+    "Vassilis Kekatos",
+    "\u0393\u03b5\u03ce\u03c1\u03b3\u03b9\u03bf\u03c2 \u03a4\u03c3\u03b1\u03bf\u03cd\u03c3\u03bf\u03b3\u03bb\u03bf\u03c5"
+  ],
+  "venue": "Electric Power Systems Research",
+  "abstract": "Contemporary power systems are experiencing a growing integration of flexible resources on the consumer side. Different from flexible demand that submits specific bids to energy markets, price-responsive demand (PRD) adjusts its power consumption without notice, simply based on the resulting electricity prices as well as internal priorities and limitations. In this paper, we demonstrate how a high penetration of PRD (the behavior of which is invisible to the operator during the day-ahead unit commitment stage) results in systematic inefficiency costs and formulate the so-termed decision-focused learning problem of learning to provide a demand forecast which, once fed as an input to the operator\u2019s economic dispatch optimization problem, results in an efficient dispatch. Interestingly, the prescribed demand forecast affects the resulting prices, which in turn affect the actual demand realization, giving rise to a decision-dependent uncertainty. Motivated by the problem\u2019s hard-to-evaluate objective function, we solve it using Bayesian optimization. The empirical evaluations demonstrate significant savings in the effective real-time system cost, compared to the current practice of using the default demand forecast. Moreover, the method is shown to achieve a system cost that is fairly close to the one achieved by a system that fully integrates PRD into the day-ahead process; but without requiring any change in the operator\u2019s existing dispatch algorithm while avoiding all efforts necessary for the integration of flexible demand, which is a widely pursued field of ongoing research."
+}

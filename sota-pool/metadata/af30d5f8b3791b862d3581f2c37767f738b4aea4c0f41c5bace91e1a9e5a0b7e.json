@@ -1,0 +1,18 @@
+{
+  "identifier": "10.48550/arxiv.1912.02175",
+  "resolver": "openalex",
+  "metadata_digest": "af30d5f8b3791b862d3581f2c37767f738b4aea4c0f41c5bace91e1a9e5a0b7e",
+  "title": "Differentiation of Blackbox Combinatorial Solvers",
+  "doi": "https://doi.org/10.17617/3.yjcq5s",
+  "year": 2019,
+  "full_text_url": "https://arxiv.org/pdf/1912.02175",
+  "authors": [
+    "Marin Vlastelica",
+    "Anselm Paulus",
+    "V\u00edt Musil",
+    "Georg Martius",
+    "Michal Rol\u00ednek"
+  ],
+  "venue": "arXiv (Cornell University)",
+  "abstract": "Achieving fusion of deep learning with combinatorial algorithms promises transformative changes to artificial intelligence. One possible approach is to introduce combinatorial building blocks into neural networks. Such end-to-end architectures have the potential to tackle combinatorial problems on raw input data such as ensuring global consistency in multi-object tracking or route planning on maps in robotics. In this work, we present a method that implements an efficient backward pass through blackbox implementations of combinatorial solvers with linear objective functions. We provide both theoretical and experimental backing. In particular, we incorporate the Gurobi MIP solver, Blossom V algorithm, and Dijkstra's algorithm into architectures that extract suitable features from raw inputs for the traveling salesman problem, the min-cost perfect matching problem and the shortest path problem. The code is available at https://github.com/martius-lab/blackbox-backprop."
+}

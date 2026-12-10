@@ -1,0 +1,15 @@
+{
+  "identifier": "10.3390/app11010018",
+  "resolver": "openalex",
+  "metadata_digest": "2fdc1d6096abae3a7ce773ffd2a57654eaff2a04b20c1d59daa62e43c6346558",
+  "title": "Application of Predictive Maintenance Concepts Using Artificial Intelligence Tools",
+  "doi": "https://doi.org/10.3390/app11010018",
+  "year": 2020,
+  "full_text_url": "https://www.mdpi.com/2076-3417/11/1/18/pdf?version=1609133791",
+  "authors": [
+    "Diogo Cardoso",
+    "Lu\u00eds Andrade Ferreira"
+  ],
+  "venue": "Applied Sciences",
+  "abstract": "The growing competitiveness of the market, coupled with the increase in automation driven with the advent of Industry 4.0, highlights the importance of maintenance within organizations. At the same time, the amount of data capable of being extracted from industrial systems has increased exponentially due to the proliferation of sensors, transmission devices and data storage via Internet of Things. These data, when processed and analyzed, can provide valuable information and knowledge about the equipment, allowing a move towards predictive maintenance. Maintenance is fundamental to a company\u2019s competitiveness, since actions taken at this level have a direct impact on aspects such as cost and quality of products. Hence, equipment failures need to be identified and resolved. Artificial Intelligence tools, in particular Machine Learning, exhibit enormous potential in the analysis of large amounts of data, now readily available, thus aiming to improve the availability of systems, reducing maintenance costs, and increasing operational performance and support in decision making. In this dissertation, Artificial Intelligence tools, more specifically Machine Learning, are applied to a set of data made available online and the specifics of this implementation are analyzed as well as the definition of methodologies, in order to provide information and tools to the maintenance area."
+}

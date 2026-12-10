@@ -1,0 +1,17 @@
+{
+  "identifier": "10.1609/aaai.v34i02.5521",
+  "resolver": "openalex",
+  "metadata_digest": "f942f6be54e075faa9edb75256dbd630eec642008fd521a6904497949c7c3213",
+  "title": "Smart Predict-and-Optimize for Hard Combinatorial Optimization Problems",
+  "doi": "https://doi.org/10.1609/aaai.v34i02.5521",
+  "year": 2020,
+  "full_text_url": "https://doi.org/10.1609/aaai.v34i02.5521",
+  "authors": [
+    "Jayanta Mandi",
+    "Emir Demirovi\u0107",
+    "Peter J. Stuckey",
+    "Tias Guns"
+  ],
+  "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+  "abstract": "Combinatorial optimization assumes that all parameters of the optimization problem, e.g. the weights in the objective function, are fixed. Often, these weights are mere estimates and increasingly machine learning techniques are used to for their estimation. Recently, Smart Predict and Optimize (SPO) has been proposed for problems with a linear objective function over the predictions, more specifically linear programming problems. It takes the regret of the predictions on the linear problem into account, by repeatedly solving it during learning. We investigate the use of SPO to solve more realistic discrete optimization problems. The main challenge is the repeated solving of the optimization problem. To this end, we investigate ways to relax the problem as well as warm-starting the learning and the solving. Our results show that even for discrete problems it often suffices to train by solving the relaxation in the SPO loss. Furthermore, this approach outperforms the state-of-the-art approach of Wilder, Dilkina, and Tambe. We experiment with weighted knapsack problems as well as complex scheduling problems, and show for the first time that a predict-and-optimize approach can successfully be used on large-scale combinatorial optimization problems."
+}

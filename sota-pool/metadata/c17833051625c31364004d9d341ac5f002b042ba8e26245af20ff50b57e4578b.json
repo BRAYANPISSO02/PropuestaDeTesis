@@ -1,0 +1,16 @@
+{
+  "identifier": "10.1016/j.apenergy.2023.122556",
+  "resolver": "openalex",
+  "metadata_digest": "c17833051625c31364004d9d341ac5f002b042ba8e26245af20ff50b57e4578b",
+  "title": "Reliability-aware multi-objective approach for predictive asset management: A Danish distribution grid case study",
+  "doi": "https://doi.org/10.1016/j.apenergy.2023.122556",
+  "year": 2024,
+  "full_text_url": "https://doi.org/10.1016/j.apenergy.2023.122556",
+  "authors": [
+    "Hamid Mirshekali",
+    "Lasse Kappel Mortensen",
+    "Hamid Reza Shaker"
+  ],
+  "venue": "Applied Energy",
+  "abstract": "The transition towards sustainable practices and a reliable electricity grid accommodates the rising electrification of the heating and transportation sectors. Aging, environmental factors, and operational conditions of electrical grid infrastructure contribute to a higher likelihood of faults. This leads to a reduced level of reliability, emphasizing the importance of renewing electrical grid infrastructure, particularly underground cables. Optimally replacing cables is essential, taking into account various factors like reducing the fault probability, minimizing the cost of power outages, and enhancing reliability within the budgetary constraint. This paper introduces an innovative methodology to predictive asset management for replacing underground cables using multi-objective optimization approach. Three objective functions are formulated: number of replaced cables, cost of power outages, and reliability, which is determined through metrics like SAIFI, SAIDI, and ASIDI. These objectives are modeled as mixed-integer programming creating a multi-objective optimization problem, which is addressed using the epsilon-constraint approach. The optimization model identifies the cables that should be replaced within the budget constraint, aiming to optimize the objectives. The effectiveness of this approach is assessed using a real Danish distribution grid. The findings indicate that, compared to methods based on the cable age, fault vulnerability, and risk assessment, the proposed method demonstrates superior performance in terms of reliability metrics and power outage cost."
+}

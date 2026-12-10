@@ -1,0 +1,19 @@
+{
+  "identifier": "10.24963/ijcai.2021/390",
+  "resolver": "openalex",
+  "metadata_digest": "2cc94df277f20e1545336b28a21394ccb9d4c31ad582af14a6c5dce74cd13bf3",
+  "title": "Contrastive Losses and Solution Caching for Predict-and-Optimize",
+  "doi": "https://doi.org/10.24963/ijcai.2021/390",
+  "year": 2021,
+  "full_text_url": "https://www.ijcai.org/proceedings/2021/0390.pdf",
+  "authors": [
+    "Maxime Mulamba",
+    "Jayanta Mandi",
+    "Michelangelo Diligenti",
+    "Michele Lombardi",
+    "V\u00edctor Bucarey L.",
+    "Tias Guns"
+  ],
+  "venue": null,
+  "abstract": "Many decision-making processes involve solving a combinatorial optimization problem with uncertain input that can be estimated from historic data. Recently, problems in this class have been successfully addressed via end-to-end learning approaches, which rely on solving one optimization problem for each training instance at every epoch. In this context, we provide two distinct contributions. First, we use a Noise Contrastive approach to motivate a family of surrogate loss functions, based on viewing non-optimal solutions as negative examples. Second, we address a major bottleneck of all predict-and-optimize approaches, i.e. the need to frequently recompute optimal solutions at training time. This is done via a solver-agnostic solution caching scheme, and by replacing optimization calls with a lookup in the solution cache. The method is formally based on an inner approximation of the feasible space and, combined with a cache lookup strategy, provides a controllable trade-off between training time and accuracy of the loss approximation. We empirically show that even a very slow growth rate is enough to match the quality of state-of-the-art methods, at a fraction of the computational cost."
+}

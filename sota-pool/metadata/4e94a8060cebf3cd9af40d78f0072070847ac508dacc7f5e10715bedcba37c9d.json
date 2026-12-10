@@ -1,0 +1,16 @@
+{
+  "identifier": "10.28991/esj-2022-06-04-017",
+  "resolver": "openalex",
+  "metadata_digest": "4e94a8060cebf3cd9af40d78f0072070847ac508dacc7f5e10715bedcba37c9d",
+  "title": "Application of Machine Learning Methods for Asset Management on Power Distribution Networks",
+  "doi": "https://doi.org/10.28991/esj-2022-06-04-017",
+  "year": 2022,
+  "full_text_url": "https://www.ijournalse.org/index.php/ESJ/article/download/1128/pdf",
+  "authors": [
+    "Gopal Lal Rajora",
+    "Miguel Angel Sanz-Bobi",
+    "Carlos Mateo"
+  ],
+  "venue": "Emerging Science Journal",
+  "abstract": "This study aims to study the different kinds of Machine Learning (ML) models and their working principles for asset management in power networks. Also, it investigates the challenges behind asset management and its maintenance activities. In this review article, Machine Learning (ML) models are analyzed to improve the lifespan of the electrical components based on the maintenance management and assessment planning policies. The articles are categorized according to their purpose: 1) classification, 2) machine learning, and 3) artificial intelligence mechanisms. Moreover, the importance of using ML models for proper decision making based on the asset management plan is illustrated in a detailed manner. In addition to this, a comparative analysis between the ML models is performed, identifying the advantages and disadvantages of these techniques. Then, the challenges and managing operations of the asset management strategies are discussed based on the technical and economic factors. The proper functioning, maintenance and controlling operations of the electric components are key challenging and demanding tasks in the power distribution systems. Typically, asset management plays an essential role in determining the quality and profitability of the elements in the power network. Based on this investigation, the most suitable and optimal machine learning technique can be identified and used for future work. Doi: 10.28991/ESJ-2022-06-04-017 Full Text: PDF"
+}

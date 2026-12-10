@@ -1,0 +1,17 @@
+{
+  "identifier": "10.1109/tpwrs.2023.3309862",
+  "resolver": "openalex",
+  "metadata_digest": "74a2817f0768c5f46d806439de14c26f2347d661f78dbac51ffb61832106455e",
+  "title": "Dynamic Restoration of Active Distribution Networks by Coordinated Repair Crew Dispatch and Cold Load Pickup",
+  "doi": "https://doi.org/10.1109/tpwrs.2023.3309862",
+  "year": 2023,
+  "full_text_url": "https://osuva.uwasa.fi/bitstream/10024/17069/2/Osuva_Pang_Wang_Hatziargyriou_Wen_2024.pdf",
+  "authors": [
+    "Kaiyuan Pang",
+    "Chongyu Wang",
+    "Nikos D. Hatziargyriou",
+    "Fushuan Wen"
+  ],
+  "venue": "IEEE Transactions on Power Systems",
+  "abstract": "This article presents a dynamic restoration strategy for active distribution networks (ADNs) by coordinating repair crew dispatch and frequency-constrained cold load pickup. To incorporate the stochastic repair time, the repair crew dispatch is formulated as \u201cevent-driven\u201d with the implementation of model predictive control (MPC). The stochastic repair time is estimated, convexified, and updated dynamically with each MPC execution. The finish of a repair task triggers the subsequent cold load pickup model, where the frequency dynamics are computed and linearly constrained with the help of a uniform frequency response model for low-inertia systems. Next, a co-optimization framework of the two models is developed to coordinate the repair crew dispatch and cold load pickup under a unified time scale. Numerical results on a modified IEEE 33-node test feeder and a real-world 136-node distribution system have verified the effectiveness of the proposed model."
+}

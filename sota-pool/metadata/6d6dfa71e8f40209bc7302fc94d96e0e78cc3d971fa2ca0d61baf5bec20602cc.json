@@ -1,0 +1,17 @@
+{
+  "identifier": "10.1109/tpwrd.2012.2227832",
+  "resolver": "openalex",
+  "metadata_digest": "6d6dfa71e8f40209bc7302fc94d96e0e78cc3d971fa2ca0d61baf5bec20602cc",
+  "title": "A Comprehensive Scheme for Reliability Centered Maintenance in Power Distribution Systems\u2014Part I: Methodology",
+  "doi": "https://doi.org/10.1109/tpwrd.2012.2227832",
+  "year": 2013,
+  "full_text_url": null,
+  "authors": [
+    "Payman Dehghanian",
+    "Mahmud Fotuhi\u2010Firuzabad",
+    "Farrokh Aminifar",
+    "Roy Billinton"
+  ],
+  "venue": "IEEE Transactions on Power Delivery",
+  "abstract": "Although reliability-centered maintenance (RCM) has proven its noticeable merits in many industries, has not been yet furnished with efficient analytical methods in the power engineering context. The first of this two-paper set presents a practical framework by which the RCM procedure can be implemented in power distribution systems. The proposed algorithm consists of three main stages. The prerequisites of the analysis are outlined in the first stage. In the second stage, an approach is developed to identify the network's critical components, from the reliability point of view. Having practically modeled the components' failure rates, an efficient cost/benefit evaluation approach is then proposed to distinguish a variety of maintenance plans. The optimal set of maintenance strategies is next adopted for implementation. The algorithm is terminated in the third stage by recording both technical and economical outcomes for tuning the forward maintenance activities. The proposed methodology, although tailored to distribution networks, is generic enough to be applied to other power system areas. In the companion paper, the proposed methodology is examined by application to the Birka distribution system of Stockholm City, Sweden, and more practical aspects are discussed."
+}

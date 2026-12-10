@@ -1,0 +1,18 @@
+{
+  "identifier": "10.3390/computation14010002",
+  "resolver": "openalex",
+  "metadata_digest": "b66a4184702362cc40da19e7cae518181ef570898b3b1f61ece4a2f6f3182526",
+  "title": "An Interpretable Artificial Intelligence Approach for Reliability and Regulation-Aware Decision Support in Power Systems",
+  "doi": "https://doi.org/10.3390/computation14010002",
+  "year": 2025,
+  "full_text_url": "https://doi.org/10.3390/computation14010002",
+  "authors": [
+    "Diego Armando P\u00e9rez-Rosero",
+    "Santiago Pineda-Quintero",
+    "Juan Carlos \u00c1lvarez-Barreto",
+    "Andr\u00e9s Marino \u00c1lvarez-Meza",
+    "German Castellanos-Dominguez"
+  ],
+  "venue": "Computation",
+  "abstract": "Modern medium-voltage (MV) distribution networks face increasing reliability challenges driven by aging assets, climate variability, and evolving operational demands. In Colombia and across Latin America, reliability metrics, such as the System Average Interruption Frequency Index (SAIFI), standardized under IEEE 1366, serve as key indicators for regulatory compliance and service quality. However, existing analytical approaches struggle to jointly deliver predictive accuracy, interpretability, and traceability required for regulated environments. Here, we introduce CRITAIR (Criticality Analysis through Interpretable Artificial Intelligence-based Recommendations), an integrated framework that combines predictive modeling, explainable analytics, and regulation-aware reasoning to enhance reliability management in MV networks. CRITAIR unifies three components: (i) a TabNet-based predictive module that estimates SAIFI using outage, asset, and meteorological data while producing global and local attributions; (ii) an agentic retrieval-and-reasoning stage that grounds recommendations in regulatory evidence from RETIE and NTC 2050; and (iii) interpretable reasoning graphs that map decision pathways. Evaluations conducted on real operational data demonstrate that CRITAIR achieves competitive predictive performance\u2014comparable to Random Forest and XGBoost\u2014while maintaining transparency through sparse attention and sequential feature explainability. Also, our regulation-aware reasoning module exhibits coherent and verifiable recommendations, achieving high semantic alignment scores (BERTScore) and expert-rated interpretability. Overall, CRITAIR bridges the gap between predictive analytics and regulatory governance, offering a transparent, auditable, and deployment-ready solution for digital transformation in electric distribution systems."
+}

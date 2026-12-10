@@ -1,0 +1,16 @@
+{
+  "identifier": "10.1049/gtd2.12190",
+  "resolver": "openalex",
+  "metadata_digest": "0c22c58f5748cff07e534ca8bca6fe625af43bd39e84c1d6c40620ffb9e3fa57",
+  "title": "Advanced replacement strategies for low voltage distribution grids",
+  "doi": "https://doi.org/10.1049/gtd2.12190",
+  "year": 2021,
+  "full_text_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1049/gtd2.12190",
+  "authors": [
+    "Maikel Klerx",
+    "Johan Morren",
+    "J.G. Slootweg"
+  ],
+  "venue": "IET Generation Transmission & Distribution",
+  "abstract": "Abstract Low voltage distribution grids play an important role in the energy transition\u2014both in generation and demand. In the coming decades the reliability of these grids may deteriorate due to asset ageing. Various maintenance (replacement) strategies are compared in order to mitigate this. For multiple scenarios, it is analysed under which circumstances and when alternative strategies are more profitable than current practice towards managing low voltage assets. Under all scenarios utilities are advised to actively seek collaboration with other utilities and institutions in order to increase efficiency, reduce nuisance, achieve future\u2010proofness and minimise risks. Also, opportunities for condition\u2010based approaches exist with the increasing application of distribution automation."
+}

@@ -1,0 +1,20 @@
+{
+  "identifier": "10.3390/en14164987",
+  "resolver": "openalex",
+  "metadata_digest": "2fe5922912a330c60ce2699b4667994db763500b9d2b59727b84a44524f6de0f",
+  "title": "Optimal Decision Making in Electrical Systems Using an Asset Risk Management Framework",
+  "doi": "https://doi.org/10.3390/en14164987",
+  "year": 2021,
+  "full_text_url": "https://www.mdpi.com/1996-1073/14/16/4987/pdf?version=1629118323",
+  "authors": [
+    "David L. Alvarez",
+    "Diego F. Rodriguez",
+    "Alben Cardenas",
+    "Filipe Faria da Silva",
+    "Claus Leth Bak",
+    "Rodolfo Garc\u00eda-Sierra",
+    "Sergio Raul Rivera"
+  ],
+  "venue": "Energies",
+  "abstract": "In this paper, a methodology for optimal decision making for electrical systems is addressed. This methodology seeks to identify and to prioritize the replacement and maintenance of a power asset fleet optimizing the return of investment. It fulfills this objective by considering the risk index, the replacement and maintenance costs, and the company revenue. The risk index is estimated and predicted for each asset using both its condition records and by evaluating the consequence of its failure. The condition is quantified as the probability of failure of the asset, and the consequence is determined by the impact of the asset failure on the whole system. Failure probability is estimated using the health index as scoring of asset condition. The consequence is evaluated considering a failure impact on the objectives of reliability (energy not supplied -ENS), environment, legality, and finance using Monte Carlo simulations for an assumed period of planning. Finally, the methodology was implemented in an open-source library called PywerAPM for assessing optimal decisions, where the proposed mathematical optimization problem is solved. As a benchmark, the power transformer fleet of the New England IEEE 39 Bus System was used. Condition records were provided by a local utility to compute the health index of each transformer. Subsequently, a Monte Carlo contingency simulation was performed to estimate the energy not supplied for a period of analysis of 10 years. As a result, the fleet is ranked according to risk index, and the optimal replacement and maintenance are estimated for the entire fleet."
+}

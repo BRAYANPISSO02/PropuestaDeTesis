@@ -1,0 +1,17 @@
+{
+  "identifier": "10.1002/etep.2193",
+  "resolver": "openalex",
+  "metadata_digest": "b9b7e6175a74f2032c61711ea7e56163a5f189199f7b03c22e835e71881fe756",
+  "title": "A literature survey on asset management in electrical power [transmission and distribution] system",
+  "doi": "https://doi.org/10.1002/etep.2193",
+  "year": 2016,
+  "full_text_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/etep.2193",
+  "authors": [
+    "Swasti R. Khuntia",
+    "Jose Luis Rueda",
+    "S. Bouwman",
+    "Mart A. M. M. van der Meijden"
+  ],
+  "venue": "International Transactions on Electrical Energy Systems",
+  "abstract": "Asset management is one of the key components in a transforming electric power industry. Electric power industry is undergoing significant changes because of technical, socio-economical and environmental developments. Also, because of restructuring and deregulation, the focus has been on transmission and distribution assets that include transmission lines, power transformers, protection devices, substation equipment and support structures. This study aims to provide a detailed exposure to asset management classification, various interesting maintenance methods and theories developed. The work encompasses the issue of data management in recent years. Because of the use of various smart metering devices, large amounts of information are being collected. The advent of data-mining techniques has changed the asset management scenario, and it has been covered in this survey paper. In the end, it also discusses various risk assessment techniques in asset management developed and used for academic research and industries. It is accompanied with survey results from pan-European Transmission System Operator (TSOs) on various aspects in asset management. Copyright \u00a9 2016 John Wiley & Sons, Ltd."
+}

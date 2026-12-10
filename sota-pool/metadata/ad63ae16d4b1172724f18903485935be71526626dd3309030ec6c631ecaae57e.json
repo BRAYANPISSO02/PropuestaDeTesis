@@ -1,0 +1,18 @@
+{
+  "identifier": "10.3390/en18205454",
+  "resolver": "openalex",
+  "metadata_digest": "ad63ae16d4b1172724f18903485935be71526626dd3309030ec6c631ecaae57e",
+  "title": "Monthly Power Outage Maintenance Scheduling for Power Grids Based on Interpretable Reinforcement Learning",
+  "doi": "https://doi.org/10.3390/en18205454",
+  "year": 2025,
+  "full_text_url": "https://www.mdpi.com/1996-1073/18/20/5454/pdf?version=1760618202",
+  "authors": [
+    "Wei Hong Tang",
+    "Xun Mao",
+    "Kai Lv",
+    "Zhichen Cai",
+    "Zhenhuan Ding"
+  ],
+  "venue": "Energies",
+  "abstract": "This paper proposes an interpretable optimization method for power grid outage scheduling based on reinforcement learning. An outage scheduling optimization model is proposed, considering the convergence of power flow calculation, voltage violations, and operational economic behavior as objectives, while considering constraints such as simultaneous outage constraints, mutually exclusive constraints, and maintenance windows. Key features of the outage schedule are selected based on Shapley values to construct a Markov optimization model for outage scheduling. A deep reinforcement learning agent is established to optimize the outage schedule. The proposed method is applied to the IEEE-39 and IEEE-118 bus system for validation. Experimental results show that the proposed method outperforms existing algorithms in terms of voltage violation, total power losses, and computational time. The proposed method eliminates all voltage violations and reduces active power losses up to 5.7% and computation time by 6.8 h compared to conventional heuristic algorithms."
+}
