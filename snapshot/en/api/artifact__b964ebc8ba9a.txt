@@ -1,0 +1,35 @@
+<!-- proposal-workspace:artifact:v1 -->
+# El problema central es que los modelos de inteligencia artificial para diagnóstico de redes de distribución operan desvinculados de la lógica financiera corporativa, debido a la incapacidad de los alg
+
+## Esto se descompone en dos pilares: (1) un marco algorítmico de optimización enfocado en la decisión (Decision-Focused Learning / SPO) que conecta la pérdida predictiva con el arrepentimiento financier
+
+El problema central es que los modelos de inteligencia artificial para diagnóstico de redes de distribución operan desvinculados de la lógica financiera corporativa, debido a la incapacidad de los algoritmos basados en gradiente para procesar funciones de costo discretas y no derivables. Esto se descompone en dos pilares: (1) un marco algorítmico de optimización enfocado en la decisión (Decision-Focused Learning / SPO) que conecta la pérdida predictiva con el arrepentimiento financiero, y (2) un motor agéntico de aprendizaje por refuerzo interpretable y seguro que prioriza planes de inversión en la frontera de eficiencia de Pareto equilibrando el indicador SAIFI y el presupuesto de CAPEX/OPEX.
+
+
+## Hypotheses
+
+### H1 — Decision-focused predictor (C1)
+
+**Statement.** A decision-focused (SPO+) failure-risk predictor lowers CAPEX/OPEX decision regret relative to an accuracy-trained predictor of equal forecast quality, under the same planner, asymmetric cost matrix, and CHEC contract catalogue, on the same rolling-origin backtest horizon.
+
+**Test.** Paired rolling-origin backtest on CHEC's medium-voltage history. Regret is the realized cost of the plan chosen from the forecast minus the oracle cost under the true failures. Report a bootstrap confidence interval on the paired difference, with forecast AUC and RMSE held comparable across arms. Evaluate temporal stability and robustness across folds that span asset aging and climate variability, reporting regret per regime and its drift.
+
+**Falsified if.** The paired difference in regret is non-negative, or its confidence interval contains zero, in the pooled test or in the temporal stability assessment.
+
+**Frozen assumptions.** The planner and the cost model are frozen across arms: CREG's asymmetric cost matrix and CHEC's real contractual catalogue of 142 activities with unit costs in COP.
+
+### H2 — Safety-constrained RL prioritizer (C2)
+
+**Statement.** Under identical budgets and CREG's asymmetric cost matrix, a safety-constrained, interpretable RL prioritizer attains plans closer to the cost-reliability Pareto frontier, with fewer SAIDI, SAIFI, and budget constraint violations, than rule-based and greedy-accuracy rankings, and its advantage is stable over the evaluation horizon under non-stationarity.
+
+**Test.** Hypervolume and normalized distance to the empirical frontier built from the best-known feasible plan set estimated from historical backtesting; exact enumeration is reserved for small pilot circuits because the 27,390-span network makes global enumeration infeasible. Measure the rate of SAIDI, SAIFI, and budget constraint violations, and explanation stability across seeds. Evaluate temporal stability and robustness of the frontier position under asset aging and climate variability.
+
+**Falsified if.** The prioritizer fails to dominate the greedy-accuracy ranking at the same budget, or its frontier position or constraint-violation rate degrades beyond the stated tolerance under the temporal stability assessment.
+
+### H3 — Joint composition (C1 + C2)
+
+**Statement.** The composed decision-focused predictor plus safe RL prioritizer yields lower regret and a better frontier position than either component alone and than the accuracy-plus-RL ablation, and the joint gain persists across rolling-origin folds that span asset-aging and climate-variability regimes.
+
+**Test.** Two-by-two ablation (loss by prioritizer) with paired significance tests; report regret, frontier position, and constraint violations per cell and per regime.
+
+**Falsified if.** The joint gain is within noise of the strongest single component, pooled or in the temporal stability assessment.
